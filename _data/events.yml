@@ -1,26 +1,19 @@
 - title: Own Your Home Program Registration Deadline
-  date: 2025-12-15
+  date: 2026-12-15
   date-end:
   time:
   link-text: Learn More
   link-url: /summer/register
 
 - title: Summer Camp Early Bird Deadline
-  date: 2026-02-01
+  date: 2027-02-01
   date-end:
   time:
   link-text: Learn More
   link-url: /summer/register
 
-- title: Virtual Leaders Meeting
-  date: 2026-02-26
-  date-end:
-  time: 7:00 PM
-  link-text: Register Now
-  link-url: https://scoutingphilly.zoom.us/webinar/register/WN_KKjOLUsiSOKwUMYpgAdBsQ
-
 - title: Summer Camp Program Deposit Due
-  date: 2026-03-31
+  date: 2027-03-31
   date-end:
   time:
   link-text: Learn More
@@ -28,114 +21,80 @@
   highlight: true
 
 - title: Summer Camp Merit Badge & Program Registration
-  date: 2026-04-11
+  date: 2027-04-03
   date-end:
   time:
   link-text: Learn More
   link-url: /summer/merit-badges
   highlight: true
 
-- title: Virtual Leaders Meeting (SPL Edition)
-  date: 2026-04-14
-  date-end:
-  time: 7:00 PM
-  link-text: Register Now
-  link-url: https://scoutingphilly.zoom.us/webinar/register/WN_C4tEaNkdSdiElzjT5TghcA
-
-- title: Unami Lodge Spring Service 2
-  date: 2026-05-15
-  date-end: 2026-05-17
+- title: Resica 911 Camporee
+  date: 2027-04-30
+  date-end: 2027-05-02
   time:
   link-text:
   link-url:
-
-- title: Virtual Leaders Meeting
-  date: 2026-05-21
-  date-end:
-  time: 7:00 PM
-  link-text: Register Now
-  link-url: https://scoutingphilly.zoom.us/webinar/register/WN_ECblgouXSQ6LfzXGb8SzGQ
-
-- title: Webelos & AOL Week Parents Meeting
-  date: 2026-07-06
-  date-end:
-  time: 7:00 PM
-  link-text:
-  link-url:
-
-- title: National Camping School
-  date: 2026-05-30
-  date-end: 2026-06-05
-  time:
-  link-text: Learn More
-  link-url: /event/ncs
 
 - title: Scouts BSA Resident Camp - Week 1
-  date: 2026-06-28
-  date-end: 2026-07-04
+  date: 2027-06-27
+  date-end: 2027-07-03
   time:
   link-text: Register Now
-  link-url: /2026
+  link-url: /2027
   highlight: true
 
 - title: Scouts BSA Resident Camp - Week 2
-  date: 2026-07-05
-  date-end: 2026-07-11
+  date: 2027-07-04
+  date-end: 2027-07-10
   time:
   link-text: Register Now
-  link-url: /2026
+  link-url: /2027
   highlight: true
 
 - title: Scouts BSA Resident Camp - Week 3
-  date: 2026-07-12
-  date-end: 2026-07-18
+  date: 2027-07-11
+  date-end: 2027-07-17
   time:
   link-text: Register Now
-  link-url: /2026
+  link-url: /2027
   highlight: true
 
 - title: Scouts BSA Resident Camp - Week 4
-  date: 2026-07-19
-  date-end: 2026-07-25
+  date: 2027-07-18
+  date-end: 2027-07-24
   time:
   link-text: Register Now
-  link-url: /2026
+  link-url: /2027
   highlight: true
 
 - title: Scouts BSA Resident Camp - Week 5
-  date: 2026-07-26
-  date-end: 2026-08-01
+  date: 2027-07-25
+  date-end: 2027-07-31
   time:
   link-text: Register Now
-  link-url: /2026
+  link-url: /2027
   highlight: true
 
-- title: Scouts BSA Resident Camp - Week 6
-  date: 2026-08-02
-  date-end: 2026-08-08
-  time:
-  link-text: Register Now
-  link-url: /2026
-  highlight: true
-
-- title: Webelos & AOL Week
-  date: 2026-08-02
-  date-end: 2026-08-08
+- title: Webelos & AOL Camp - Week 5
+  date: 2027-07-25
+  date-end: 2027-07-31
   time:
   link-text: Register Now
   link-url: /webelos
   highlight: true
 
-- title: Unami Lodge Fall Fellowship
-  date: 2026-10-02
-  date-end: 2026-10-04
+- title: Scouts BSA Resident Camp - Week 6
+  date: 2027-08-01
+  date-end: 2027-08-07
   time:
-  link-text:
-  link-url:
+  link-text: Register Now
+  link-url: /2027
+  highlight: true
 
-- title: Halloweekend at Resica Falls
-  date: 2026-10-24
-  date-end:
+- title: Webelos & AOL Camp - Week 6
+  date: 2027-08-01
+  date-end: 2027-08-07
   time:
-  link-text:
-  link-url:
+  link-text: Register Now
+  link-url: /webelos
+  highlight: true
