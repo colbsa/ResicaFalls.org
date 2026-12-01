@@ -8,7 +8,7 @@ slides:
     link: /summer
   - image: /img/slider/2024.12.02-Giving-Tuesday.png
     alt: "Support Camp this Giving Tuesday"
-    link: https://colbsa.org/wishlist
+    link: https://secure.ngpvan.com/3bHF4R5i10KRPIu9ZGzsRw2
   - image: /img/slider/2024.04.13-Brenner-Lodge.png
     alt: "Making the Dream a Reality - Brenner Lodge"
     link: /brennerlodge
