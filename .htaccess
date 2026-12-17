@@ -172,14 +172,13 @@ Redirect 301 /YouTube https://www.youtube.com/channel/UCmBA0mO4ZwLxxKxuJuLdXWg
 # Redirect 301 /staffapparel https://resicatradingpost.square.site/staff-apparel
 Redirect 301 /closingreport /staff-downloads
 
-Redirect /leaders-update https://colbsa.zoom.us/webinar/register/WN_7_TiwSL0R4qdG0wanp7-UA
-Redirect /leadersupdate https://colbsa.zoom.us/webinar/register/WN_7_TiwSL0R4qdG0wanp7-UA
+Redirect /leaders-update https://scoutingphilly.zoom.us/webinar/register/WN_JGQrfQWESky2P8GTq2WARA
+Redirect /leadersupdate https://scoutingphilly.zoom.us/webinar/register/WN_JGQrfQWESky2P8GTq2WARA
 
-Redirect /brennerproject https://app.mobilecause.com/e/Kutx0A?vid=jgebx
-Redirect /savetom https://app.mobilecause.com/e/zL280w?vid=sq1wh
-Redirect /givingtuesday https://app.mobilecause.com/e/Kutx0A?vid=jgebx
+Redirect /brennerproject https://secure.everyaction.com/KLC2vG989Ea_Ypq5AB1q8w2
+Redirect /givingtuesday https://secure.ngpvan.com/3bHF4R5i10KRPIu9ZGzsRw2
 
-Redirect /ownyourhome /files/summer/2026_Own_Your_Home.pdf
+Redirect /ownyourhome /files/summer/2026_2027_Own_Your_Home.pdf
 
 Redirect /ccip /files/RFSR-CCIP_2022-2027.pdf
 Redirect /CCIP /files/RFSR-CCIP_2022-2027.pdf
@@ -200,14 +199,14 @@ Redirect /alert /alerts
 Redirect /texts /alerts
 Redirect /sms /alerts
 
-Redirect /ncs /event/ncs
-Redirect /NCS /event/ncs
+# Redirect /ncs /event/ncs
+# Redirect /NCS /event/ncs
 
-Redirect /photos /slideshow
-Redirect /photo /slideshow
+# Redirect /photos /slideshow
+# Redirect /photo /slideshow
 # Redirect /slideshow https://driveuploader.com/upload/aJ8OY4mfvZ/
 
-Redirect /staffinterest https://forms.gle/WNfKdr11rUE2zxUbA
+# Redirect /staffinterest https://forms.gle/WNfKdr11rUE2zxUbA
 
 # Redirect /moviemaking https://driveuploader.com/upload/EwQAeMboEG/
 
