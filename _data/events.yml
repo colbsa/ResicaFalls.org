@@ -12,6 +12,13 @@
   link-text: Learn More
   link-url: /summer/register
 
+- title: Leaders Update - Virtual Leaders Meeting
+  date: 2027-02-17
+  date-end:
+  time:
+  link-text: Register
+  link-url: https://scoutingphilly.zoom.us/webinar/register/WN_JGQrfQWESky2P8GTq2WARA
+
 - title: Summer Camp Program Deposit Due
   date: 2027-03-31
   date-end:
@@ -28,12 +35,26 @@
   link-url: /summer/merit-badges
   highlight: true
 
+- title: Leaders Update - Virtual Leaders Meeting
+  date: 2027-04-06
+  date-end:
+  time:
+  link-text: Register
+  link-url: https://scoutingphilly.zoom.us/webinar/register/WN_oRqR3C2SR0SmSht-dFwYjg
+
 - title: Resica 911 Camporee
   date: 2027-04-30
   date-end: 2027-05-02
   time:
   link-text:
   link-url:
+
+- title: Leaders Update - Virtual Leaders Meeting
+  date: 2027-05-20
+  date-end:
+  time:
+  link-text: Register
+  link-url: https://scoutingphilly.zoom.us/webinar/register/WN_vp7bdeqGTkanpn9XG4JFxA
 
 - title: Scouts BSA Resident Camp - Week 1
   date: 2027-06-27
