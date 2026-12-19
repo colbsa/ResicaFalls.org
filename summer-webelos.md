@@ -30,7 +30,7 @@ Meals will be served in the Dining Hall and camping will be done in one of our c
             <td><a class="btn btn-primary" href="https://scoutingevent.com/525-124480-280828">Register Now</a></td>
         </tr>
         <tr>
-            <td>1</td>
+            <td>2</td>
             <td>August 1 - August 7</td>
             <td><a class="btn btn-primary" href="https://scoutingevent.com/525-124480-280831">Register Now</a></td>
         </tr>
